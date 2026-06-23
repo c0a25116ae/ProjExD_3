@@ -142,6 +142,9 @@ class Bomb:
 
 
 class Score:
+    """
+    score機能に関するクラス
+    """
     def __init__(self):
         """
         スコア初期値、フォント、初期の文字列Surfaceを設定する
